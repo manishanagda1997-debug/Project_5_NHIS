@@ -55,7 +55,7 @@ Missing values were checked carefully before treatment. The approach was based o
 - Identifier columns were not filled with fake values.
 - Columns with very high missing values were reviewed before deciding whether they should be used.
 
-![Missing Values](README_assets/missing_values.png)
+![Missing Values](missing_values.png)
 
 ### 3. User Overview Analysis
 
@@ -69,13 +69,13 @@ Key checks include:
 - Session duration
 - Total download and upload traffic
 
-![Top Handsets](README_assets/top_handsets.png)
+![Top Handsets](top_handsets.png)
 
 ### 4. Application Traffic Analysis
 
 - The notebook analyzes traffic across major application categories such as social media, Google, email, YouTube, Netflix, gaming, and other traffic. This helps identify which services create the highest network load.
 
-![Application Traffic](README_assets/application_traffic.png)
+![Application Traffic](application_traffic.png)
 
 ### 5. Feature Engineering
 
@@ -109,7 +109,7 @@ Customer engagement was measured using:
 - Total traffic
 K-Means clustering was used to group customers into engagement segments.
 
-![Customer Traffic Distribution](README_assets/customer_traffic_distribution.png)
+![Customer Traffic Distribution](customer_traffic_distribution.png)
 
 ### 9. Customer Experience Analysis
 
@@ -149,7 +149,7 @@ Evaluation metrics:
 
 - Feature importance was also saved to understand which variables had the strongest effect on the prediction.
 
-![Feature Importance](README_assets/feature_importance.png)
+![Feature Importance](feature_importance.png)
 
 ### 12. SQL Export
 
@@ -170,7 +170,7 @@ tellco_customer_scores
 
 - The image below shows the exported table in MySQL Workbench.
 
-![MySQL Table Screenshot](README_assets/mysql_table_screenshot.png)
+![MySQL Table Screenshot](mysql_table_screenshot.png)
 
 ### 13. Model Deployment and Experiment Tracking
 
