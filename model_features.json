@@ -1,0 +1,9 @@
+[
+  "Session Frequency",
+  "Total Session Duration (ms)",
+  "Total Traffic (Bytes)",
+  "Average Traffic per Session (MB)",
+  "Avg TCP Retransmission (Bytes)",
+  "Avg RTT (ms)",
+  "Avg Throughput (kbps)"
+]

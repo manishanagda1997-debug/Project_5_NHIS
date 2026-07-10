@@ -1,0 +1,8 @@
+metric,value
+rows,21372.0
+actual_mean,0.07184484372075613
+predicted_mean,0.07184450098259397
+residual_mean,3.427381621468809e-07
+residual_std,0.0006622434095986835
+mean_absolute_residual,0.00010745859067963715
+max_absolute_residual,0.08242500000000003
